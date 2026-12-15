@@ -1,6 +1,6 @@
 # Rihlat al Dhafra
 
-A day-planning website for visiting Al Dhafra, with support for trips without a car.
+Rihlat Al Dhafra is a one-stop guide to visit Al Dhafra. It turns a visit to Al Dhafra into a day plan, then connects the visitor to the local businesses in the region. 
 
 ## Website
 The website is a single HTML file: https://github.com/mad-netizen-creator/Tatweer_mirage/blob/main/rihlat-al-dhafra.html
