@@ -2,12 +2,15 @@
 
 Rihlat Al Dhafra is a one-stop guide to visit Al Dhafra. It turns a visit to Al Dhafra into a day plan, then connects the visitor to the local businesses in the region. 
 
-## Website
-The website is a single HTML file: https://github.com/mad-netizen-creator/Tatweer_mirage/blob/main/rihlat-al-dhafra.html
+# Judges.docx
+This file gathers everything the judges need to check the working MVP in one place. 
+We have prepared the following :
+1. Live website
+2. Full code of the site
+3. Demo video
+4. Pitch deck
+5. User tests
+6. Partnership letter
 
-## Initial plan document
-The initial plan is here: https://github.com/mad-netizen-creator/Tatweer_mirage/blob/main/Rihlat%20Al%20dhafra-%20Website%20Plan%20and%20Handover%20Guide-.docx
-
-## Testing (Milestone 3)
-Testing was done with three real people. Their records are in the Releases section.
+The links for all the above are provided in the Judges.docx document.
 
