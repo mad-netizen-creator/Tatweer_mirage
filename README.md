@@ -5,7 +5,7 @@ Rihlat Al Dhafra is a one-stop guide to visit Al Dhafra. It turns a visit to Al 
 # Judges.docx
 https://github.com/mad-netizen-creator/Tatweer_mirage/blob/main/Judges.docx
 
-This file gathers everything the judges need to check the working MVP in one place. 
+Please download the document above. This file gathers everything the judges need to check the working MVP in one place. 
 We have prepared the following :
 1. Live website
 2. Full code of the site
